@@ -1,0 +1,421 @@
+
+body {
+    margin: 0;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    background-color: #eef3f0;
+}
+
+h1 {
+    text-align: center;
+    color: #14532d;
+}
+
+h2 {
+    text-align: center;
+    color: #444;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 40px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: white;
+    width: 220px;
+    padding: 25px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px #cccccc;
+}
+
+.card h3 {
+    color: #166534;
+}
+
+.card p {
+    font-size: 30px;
+    font-weight: bold;
+    color: #15803d;
+}
+
+/* MICROCLIMATE ZONE MAP */
+
+.map-section {
+    margin-top: 50px;
+    padding: 30px;
+    background: white;
+    border-radius: 18px;
+    box-shadow: 0 4px 15px #d5e0d9;
+}
+
+.map-section h2 {
+    color: #14532d;
+}
+
+.map-section > p {
+    text-align: center;
+    color: #64748b;
+}
+
+.zone-map {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.zone {
+    width: 180px;
+    padding: 25px;
+    text-align: center;
+    background: #e8f5ec;
+    border: 2px solid #86b99a;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.zone:hover {
+    background: #bbf7d0;
+    transform: translateY(-5px);
+}
+
+.zone h3 {
+    color: #14532d;
+}
+
+.zone span {
+    font-size: 25px;
+    font-weight: bold;
+    color: #15803d;
+}
+
+#zone-details {
+    margin-top: 25px;
+    padding: 20px;
+    text-align: center;
+    background: #f0fdf4;
+    border-radius: 12px;
+    color: #166534;
+}
+/* ENVIRONMENTAL STATUS PANEL */
+
+.status-section {
+    margin-top: 30px;
+    padding: 25px;
+    text-align: center;
+    background: #dcfce7;
+    border: 2px solid #86efac;
+    border-radius: 16px;
+    transition: 0.3s;
+}
+
+.status-section h2 {
+    color: #14532d;
+}
+
+.status-section h3 {
+    color: #15803d;
+    font-size: 22px;
+}
+
+.status-section p {
+    color: #166534;
+}
+/* AREA COMPARISON */
+
+.comparison-section {
+    margin-top: 35px;
+    padding: 30px;
+    background: white;
+    border-radius: 18px;
+    box-shadow: 0 4px 15px #d5e0d9;
+}
+
+.comparison-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 25px;
+}
+
+.comparison-card {
+    background: #f0fdf4;
+    border: 1px solid #86efac;
+    border-radius: 15px;
+    padding: 22px;
+    width: 200px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.comparison-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px #bbf7d0;
+}
+
+.comparison-card h3 {
+    color: #166534;
+}
+
+.comparison-card p {
+    color: #475569;
+    font-weight: 500;
+}
+/* ENVIRONMENTAL ANALYSIS */
+
+.analysis-box {
+    margin-top: 25px;
+    padding: 20px;
+    background: #ecfdf5;
+    border-left: 5px solid #16a34a;
+    border-radius: 12px;
+}
+
+.analysis-box h3 {
+    color: #14532d;
+    text-align: center;
+}
+
+.analysis-box p {
+    color: #166534;
+    font-size: 16px;
+    font-weight: bold;
+    text-align: center;
+}
+/* PROFESSIONAL DASHBOARD HEADER */
+
+.dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 35px;
+    background: #14532d;
+    color: white;
+    border-radius: 16px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 38px;
+}
+
+.brand h1 {
+    color: white;
+    margin: 0;
+    text-align: left;
+}
+
+.brand p {
+    color: #bbf7d0;
+    margin: 5px 0 0;
+}
+
+.live-indicator {
+    color: #bbf7d0;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.live-dot {
+    display: inline-block;
+    width: 9px;
+    height: 9px;
+    background: #4ade80;
+    border-radius: 50%;
+    margin-right: 7px;
+}
+/* DASHBOARD NAVIGATION */
+
+.dashboard-nav {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    padding: 18px;
+    margin-top: 15px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px #d5e0d9;
+    flex-wrap: wrap;
+}
+
+.dashboard-nav a {
+    text-decoration: none;
+    color: #166534;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.dashboard-nav a:hover {
+    color: #22c55e;
+}
+/* DATE AND TIME */
+
+.date-time {
+    text-align: right;
+    color: #bbf7d0;
+    font-size: 13px;
+}
+
+.date-time p {
+    margin: 4px;
+}
+#temperatureStatus {
+    font-size: 14px;
+    font-weight: bold;
+    color: #15803d;
+    margin-top: 8px;
+}
+#humidityStatus {
+    font-size: 14px;
+    font-weight: bold;
+    color: #15803d;
+    margin-top: 8px;
+}
+/* ABOUT PROJECT */
+
+.about-section {
+    margin-top: 35px;
+    padding: 30px;
+    background: #f0fdf4;
+    border-radius: 18px;
+    border-left: 5px solid #15803d;
+}
+
+.about-section h2 {
+    color: #14532d;
+}
+
+.about-section p {
+    color: #475569;
+    line-height: 1.8;
+    font-size: 15px;
+}
+/* DASHBOARD FOOTER */
+
+.dashboard-footer {
+    margin-top: 40px;
+    padding: 30px;
+    text-align: center;
+    background: #14532d;
+    color: white;
+    border-radius: 16px;
+}
+
+.dashboard-footer h3 {
+    color: #bbf7d0;
+    font-size: 22px;
+}
+
+.dashboard-footer p {
+    color: #dcfce7;
+    font-size: 14px;
+    margin: 8px;
+}
+
+/* MOBILE RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    .dashboard-header {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    .brand {
+        justify-content: center;
+    }
+
+    .brand h1 {
+        text-align: center;
+    }
+
+    .date-time {
+        text-align: center;
+    }
+
+    .dashboard-nav {
+        gap: 15px;
+    }
+
+    .zone-map,
+    .comparison-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .zone,
+    .comparison-card {
+        width: 80%;
+    }
+
+    .map-section,
+    .comparison-section,
+    .about-section {
+        padding: 18px;
+    }
+
+}
+
+/* ENVIRONMENTAL REPORT */
+
+.report-section {
+    margin-top: 35px;
+    padding: 30px;
+    text-align: center;
+    background: white;
+    border-radius: 18px;
+    box-shadow: 0 4px 15px #d5e0d9;
+}
+
+.report-section h2 {
+    color: #14532d;
+}
+
+.report-section p {
+    color: #64748b;
+}
+
+.report-section button {
+    margin-top: 15px;
+    padding: 14px 25px;
+    background: #15803d;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.report-section button:hover {
+    background: #14532d;
+    transform: translateY(-3px);
+}
+
+/* SENSOR CONNECTION STATUS */
+
+.connection-status {
+    margin-top: 8px;
+    padding: 8px 14px;
+    background: #dcfce7;
+    color: #166534;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    text-align: center;
+}

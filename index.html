@@ -1,0 +1,174 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Microclimate Mapping</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="dashboard-header">
+    <div class="brand">
+        <span class="logo">🌿</span>
+        <div>
+            <h1>MicroClimate</h1>
+            <p>Smart Environmental Intelligence</p>
+        </div>
+    </div>
+
+    <div class="live-indicator">
+        <div class="date-time">
+    <p id="currentDate"></p>
+    <p id="currentTime"></p>
+</div>
+        <span class="live-dot"></span>
+        LIVE MONITORING
+    </div>
+    <div id="sensorConnection" class="connection-status">
+    🟢 SENSOR CONNECTED
+</div>
+</header>
+
+    <h2>Environmental Monitoring Dashboard</h2>
+    <nav class="dashboard-nav">
+    <a href="#temperature">Overview</a>
+    <a href="#zone-details">Zone Map</a>
+    <a href="#temperatureChart">Analytics</a>
+    <a href="#hotspotStatus">Alerts</a>
+</nav>
+
+    <div class="container">
+
+        <div class="card">
+            <h3>Temperature</h3>
+            <p id="temperature">32 °C</p>
+            <p id="temperatureStatus">Checking temperature...</p>
+        </div>
+
+        <div class="card">
+            <h3>Humidity</h3>
+            <p id="humidity">65 %</p>
+            <p id="humidityStatus">Checking humidity...</p>
+        </div>
+
+        <div class="card">
+            <h3>Air Quality</h3>
+            <p id="air">45</p>
+        </div>
+
+    </div>
+
+    <section class="map-section">
+    <h2>Microclimate Zone Map</h2>
+    <p>Explore environmental conditions across monitoring zones.</p>
+
+    <div class="zone-map">
+        <div class="zone" onclick="showZone('Area A')">
+            <h3>Zone A</h3>
+            <p>Area A</p>
+            <span>24°C</span>
+        </div>
+
+        <div class="zone" onclick="showZone('Area B')">
+            <h3>Zone B</h3>
+            <p>Area B</p>
+            <span>29°C</span>
+        </div>
+
+        <div class="zone" onclick="showZone('Area C')">
+            <h3>Zone C</h3>
+            <p>Area C</p>
+            <span>32°C</span>
+        </div>
+    </div>
+
+    <div id="zone-details">
+        Select a zone to explore its conditions.
+    </div>
+   <section class="status-section">
+    <h2>Environmental Status</h2>
+    <h3 id="hotspotStatus">Checking conditions...</h3>
+    <p id="hotspotMessage">Monitoring live temperature readings.</p>
+</section>
+    <div class="alert-section">
+    <button onclick="detectHotspot()">
+        Detect Environmental Hotspots
+    </button>
+</div>
+</section>
+   <section class="graph-section">
+    <h2>Environmental Analytics</h2>
+    <p>Monitor temperature and humidity trends.</p>
+
+    <canvas id="temperatureChart"></canvas>
+    <h2>Humidity Trends</h2>
+<canvas id="humidityChart"></canvas>
+</section>
+<section class="comparison-section">
+    <h2>Area-wise Environmental Comparison</h2>
+    <div class="analysis-box">
+    <h3>Environmental Analysis</h3>
+    <p id="hottestArea">Hottest Area: Calculating...</p>
+    <p id="coolestArea">Coolest Area: Calculating...</p>
+    <p id="humidArea">Highest Humidity: Calculating...</p>
+</div>
+
+    <div class="comparison-container">
+
+        <div class="comparison-card">
+            <h3>Area A</h3>
+            <p>Temperature: 24°C</p>
+            <p>Humidity: 40%</p>
+        </div>
+
+        <div class="comparison-card">
+            <h3>Area B</h3>
+            <p>Temperature: 29°C</p>
+            <p>Humidity: 60%</p>
+        </div>
+
+        <div class="comparison-card">
+            <h3>Area C</h3>
+            <p>Temperature: 32°C</p>
+            <p>Humidity: 75%</p>
+        </div>
+
+    </div>
+</section>
+<section class="about-section">
+    <h2>About Smart Microclimate Mapping</h2>
+
+    <p>
+        This project monitors temperature and humidity across
+        different environmental zones using an IoT-based simulation.
+        It uses ESP32, DHT22, MQTT, Python and Flask to collect,
+        process and visualize environmental data in real time.
+    </p>
+
+    <p>
+        The system identifies environmental hotspots and provides
+        area-wise analysis through an interactive dashboard.
+    </p>
+</section>
+
+<section class="report-section">
+    <h2>Environmental Report</h2>
+    <p>Generate a report of the latest environmental readings.</p>
+
+    <button onclick="downloadReport()">
+        📥 Download Environmental Report
+    </button>
+</section>
+
+<footer class="dashboard-footer">
+    <h3>🌿 MicroClimate</h3>
+    <p>Smart Environmental Intelligence System</p>
+    <p>IoT Simulation Project | 2026</p>
+    <p>Designed for a Smarter and Greener Future.</p>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
